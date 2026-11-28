@@ -194,6 +194,20 @@
  ],
  "uitslagen": [
   {
+   "wedstrijdcode": 21135397,
+   "wedstrijddatum": "2026-11-28T09:45:00+0100",
+   "datumopgemaakt": "28 nov.",
+   "wedstrijd": "ST SO Soest/VVZ'49 O14-6 - Roda '46 O14-5",
+   "uitslag": null,
+   "thuisteam": "ST SO Soest/VVZ'49 O14-6",
+   "uitteam": "Roda '46 O14-5",
+   "accommodatie": "Sportpark Zonnegloren",
+   "status": "Afgelast",
+   "competitiesoort": "regulier",
+   "thuisteamLogo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png",
+   "uitteamLogo": "data/logos/E1E12846B3BD1D757A7C44046C155F67.png"
+  },
+  {
    "wedstrijdcode": 21135959,
    "wedstrijddatum": "2026-11-21T09:45:00+0100",
    "datumopgemaakt": "21 nov.",
@@ -402,6 +416,21 @@
     },
     {
      "positie": 2,
+     "teamnaam": "Nieuwland ASC O14-2",
+     "gespeeldewedstrijden": 5,
+     "gewonnen": 4,
+     "gelijk": 0,
+     "verloren": 1,
+     "doelpuntenvoor": 34,
+     "doelpuntentegen": 15,
+     "doelsaldo": 19,
+     "verliespunten": 0,
+     "punten": 12,
+     "eigenteam": "false",
+     "logo": "data/logos/BF31C4009F5F7716F6A23AC815E0DDEC.png"
+    },
+    {
+     "positie": 3,
      "teamnaam": "Hooglanderveen O14-3",
      "gespeeldewedstrijden": 3,
      "gewonnen": 3,
@@ -414,21 +443,6 @@
      "punten": 9,
      "eigenteam": "false",
      "logo": "data/logos/5FE643A204D82B32DB2B2F4BC952755D.png"
-    },
-    {
-     "positie": 3,
-     "teamnaam": "Nieuwland ASC O14-2",
-     "gespeeldewedstrijden": 4,
-     "gewonnen": 3,
-     "gelijk": 0,
-     "verloren": 1,
-     "doelpuntenvoor": 24,
-     "doelpuntentegen": 12,
-     "doelsaldo": 12,
-     "verliespunten": 0,
-     "punten": 9,
-     "eigenteam": "false",
-     "logo": "data/logos/BF31C4009F5F7716F6A23AC815E0DDEC.png"
     },
     {
      "positie": 4,
@@ -478,13 +492,13 @@
     {
      "positie": 7,
      "teamnaam": "IJsselmeervogels O14-3",
-     "gespeeldewedstrijden": 4,
+     "gespeeldewedstrijden": 5,
      "gewonnen": 1,
      "gelijk": 0,
-     "verloren": 3,
-     "doelpuntenvoor": 6,
-     "doelpuntentegen": 26,
-     "doelsaldo": -20,
+     "verloren": 4,
+     "doelpuntenvoor": 9,
+     "doelpuntentegen": 36,
+     "doelsaldo": -27,
      "verliespunten": 0,
      "punten": 3,
      "eigenteam": "false",
