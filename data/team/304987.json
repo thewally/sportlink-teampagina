@@ -124,23 +124,6 @@
  "spelers_afgeschermd": 15,
  "programma": [
   {
-   "wedstrijdcode": 21135397,
-   "wedstrijddatum": "2026-11-28T09:45:00+0100",
-   "datum": "28 nov.",
-   "aanvangstijd": "09:45",
-   "wedstrijd": "ST SO Soest/VVZ'49 O14-6 - Roda '46 O14-5",
-   "thuisteam": "ST SO Soest/VVZ'49 O14-6",
-   "uitteam": "Roda '46 O14-5",
-   "accommodatie": "Sportpark Zonnegloren",
-   "veld": "veld 2",
-   "plaats": "SOEST",
-   "status": "Afgelast",
-   "competitiesoort": "regulier",
-   "klassepoule": "3e klasse (2e fase) 12",
-   "thuisteamLogo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png",
-   "uitteamLogo": "data/logos/E1E12846B3BD1D757A7C44046C155F67.png"
-  },
-  {
    "wedstrijdcode": 21135569,
    "wedstrijddatum": "2026-12-02T18:45:00+0100",
    "datum": "2 dec.",
