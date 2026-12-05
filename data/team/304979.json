@@ -68,15 +68,151 @@
   "speeldagteam": "zaterdag speeldag"
  },
  "details": {
+  "teamnaam": "ST SO Soest/VVZ'49 O14-2",
+  "begindatum": null,
+  "einddatum": null,
+  "competitie": "",
+  "geslacht": "man",
+  "categorie": "Veld Algemeen/Zaterdag",
+  "shirtkleur": null,
+  "broekkleur": null,
+  "kousen": null,
+  "omschrijving": null,
   "foto": null
  },
  "ownLogo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png",
- "staf": [],
- "spelers": [],
+ "staf": [
+  {
+   "naam": "Blom, Ad",
+   "rol": "Overige staf",
+   "functie": "Teammanager"
+  },
+  {
+   "naam": "Floor, Melanie",
+   "rol": "Overige staf",
+   "functie": "Teammanager"
+  },
+  {
+   "naam": "Frolich, Jos",
+   "rol": "Overige staf",
+   "functie": "Teammanager"
+  },
+  {
+   "naam": "Leij- van der Velden, Marja van der",
+   "rol": "Overige staf",
+   "functie": "Teammanager"
+  },
+  {
+   "naam": "Wassenaar, Jeffry",
+   "rol": "Overige staf",
+   "functie": "Teammanager"
+  },
+  {
+   "naam": "Jasperse, Sil",
+   "rol": "Technische staf",
+   "functie": "Trainer"
+  },
+  {
+   "naam": "Steman, Niek",
+   "rol": "Technische staf",
+   "functie": "Trainer"
+  },
+  {
+   "naam": "Poelmans, Luuk",
+   "rol": "Technische staf",
+   "functie": "Trainer/coach"
+  }
+ ],
+ "spelers": [
+  {
+   "naam": "Chang, Milan",
+   "rol": "Teamspeler",
+   "functie": ""
+  },
+  {
+   "naam": "Engelbertink, Bram",
+   "rol": "Teamspeler",
+   "functie": ""
+  },
+  {
+   "naam": "Mastenbroek, Finn",
+   "rol": "Teamspeler",
+   "functie": ""
+  },
+  {
+   "naam": "Morkoc, Mert",
+   "rol": "Teamspeler",
+   "functie": "Keeper"
+  },
+  {
+   "naam": "Rensen, Stijn",
+   "rol": "Teamspeler",
+   "functie": ""
+  },
+  {
+   "naam": "Voortjes, Teun",
+   "rol": "Teamspeler",
+   "functie": ""
+  },
+  {
+   "naam": "Wassenaar, Sem",
+   "rol": "Teamspeler",
+   "functie": ""
+  }
+ ],
  "staf_afgeschermd": 0,
- "spelers_afgeschermd": 0,
- "programma": [],
+ "spelers_afgeschermd": 7,
+ "programma": [
+  {
+   "wedstrijdcode": 21134853,
+   "wedstrijddatum": "2026-12-12T09:45:00+0100",
+   "datum": "12 dec.",
+   "aanvangstijd": "09:45",
+   "wedstrijd": "ST SO Soest/VVZ'49 O14-2 - Baarn sv O14-1",
+   "thuisteam": "ST SO Soest/VVZ'49 O14-2",
+   "uitteam": "Baarn sv O14-1",
+   "accommodatie": "Sportpark Zonnegloren",
+   "veld": "veld 2",
+   "plaats": "SOEST",
+   "status": "Te spelen",
+   "competitiesoort": "regulier",
+   "klassepoule": "1e klasse (2e fase) 06",
+   "thuisteamLogo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png",
+   "uitteamLogo": "data/logos/4CF03A40AD7B7160C3D86267ACD0C85F.png"
+  },
+  {
+   "wedstrijdcode": 21134691,
+   "wedstrijddatum": "2026-12-19T09:45:00+0100",
+   "datum": "19 dec.",
+   "aanvangstijd": "09:45",
+   "wedstrijd": "ST SO Soest/VVZ'49 O14-2 - BFC O14-3",
+   "thuisteam": "ST SO Soest/VVZ'49 O14-2",
+   "uitteam": "BFC O14-3",
+   "accommodatie": "Sportpark Bosstraat-Oost",
+   "veld": "veld 1-SO Soest",
+   "plaats": "SOEST",
+   "status": "Te spelen",
+   "competitiesoort": "regulier",
+   "klassepoule": "1e klasse (2e fase) 06",
+   "thuisteamLogo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png",
+   "uitteamLogo": "data/logos/4A531CECB811B615C0DB81382D1971E6.png"
+  }
+ ],
  "uitslagen": [
+  {
+   "wedstrijdcode": 21135051,
+   "wedstrijddatum": "2026-12-05T12:15:00+0100",
+   "datumopgemaakt": "5 dec.",
+   "wedstrijd": "IJsselmeervogels O14-2 - ST SO Soest/VVZ'49 O14-2",
+   "uitslag": "1 - 2",
+   "thuisteam": "IJsselmeervogels O14-2",
+   "uitteam": "ST SO Soest/VVZ'49 O14-2",
+   "accommodatie": "Sportpark De Westmaat",
+   "status": "Uitgespeeld",
+   "competitiesoort": "regulier",
+   "thuisteamLogo": "data/logos/C6875A6D391E4AE28983CE221085F3E6.png",
+   "uitteamLogo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png"
+  },
   {
    "wedstrijdcode": 21135209,
    "wedstrijddatum": "2026-11-28T09:45:00+0100",
@@ -183,7 +319,98 @@
    "klasse": "Hoofdklasse Zwaluwen Jeugd (1e fase A-cat)",
    "poule": "E",
    "klassepoule": "Hoofdklasse Zwaluwen Jeugd (1e fase A-cat) E",
-   "stand": []
+   "stand": [
+    {
+     "positie": 1,
+     "teamnaam": "Sporting '70 O14-1JM",
+     "gespeeldewedstrijden": 5,
+     "gewonnen": 4,
+     "gelijk": 1,
+     "verloren": 0,
+     "doelpuntenvoor": 22,
+     "doelpuntentegen": 2,
+     "doelsaldo": 20,
+     "verliespunten": 0,
+     "punten": 13,
+     "eigenteam": "false",
+     "logo": "data/logos/F24051DDD56D9D1448203D80D00E20A2.png"
+    },
+    {
+     "positie": 2,
+     "teamnaam": "Hercules O14-1",
+     "gespeeldewedstrijden": 5,
+     "gewonnen": 4,
+     "gelijk": 1,
+     "verloren": 0,
+     "doelpuntenvoor": 24,
+     "doelpuntentegen": 7,
+     "doelsaldo": 17,
+     "verliespunten": 0,
+     "punten": 13,
+     "eigenteam": "false",
+     "logo": "data/logos/B527D8745EE41EBF1BE900F7156AD05E.png"
+    },
+    {
+     "positie": 3,
+     "teamnaam": "Altius O14-1",
+     "gespeeldewedstrijden": 5,
+     "gewonnen": 1,
+     "gelijk": 2,
+     "verloren": 2,
+     "doelpuntenvoor": 7,
+     "doelpuntentegen": 13,
+     "doelsaldo": -6,
+     "verliespunten": 0,
+     "punten": 5,
+     "eigenteam": "false",
+     "logo": "data/logos/2C6AF7F1405175C9956CD2D8BBC0E054.png"
+    },
+    {
+     "positie": 4,
+     "teamnaam": "Saestum O14-1",
+     "gespeeldewedstrijden": 4,
+     "gewonnen": 1,
+     "gelijk": 1,
+     "verloren": 2,
+     "doelpuntenvoor": 8,
+     "doelpuntentegen": 12,
+     "doelsaldo": -4,
+     "verliespunten": 0,
+     "punten": 4,
+     "eigenteam": "false",
+     "logo": "data/logos/9C911B1C90946183B9FE70EDF9F14AD3.png"
+    },
+    {
+     "positie": 5,
+     "teamnaam": "Wasmeer O14-1",
+     "gespeeldewedstrijden": 4,
+     "gewonnen": 1,
+     "gelijk": 1,
+     "verloren": 2,
+     "doelpuntenvoor": 6,
+     "doelpuntentegen": 17,
+     "doelsaldo": -11,
+     "verliespunten": 0,
+     "punten": 4,
+     "eigenteam": "false",
+     "logo": "data/logos/E2751DDCEE0B3BCA00F9966853744A2F.png"
+    },
+    {
+     "positie": 6,
+     "teamnaam": "ST SO Soest/VVZ'49 O14-2",
+     "gespeeldewedstrijden": 5,
+     "gewonnen": 0,
+     "gelijk": 0,
+     "verloren": 5,
+     "doelpuntenvoor": 6,
+     "doelpuntentegen": 22,
+     "doelsaldo": -16,
+     "verliespunten": 0,
+     "punten": 0,
+     "eigenteam": "true",
+     "logo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png"
+    }
+   ]
   },
   {
    "poulecode": 845231,

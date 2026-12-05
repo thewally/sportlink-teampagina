@@ -1,5 +1,19 @@
 [
  {
+  "wedstrijdcode": 21136317,
+  "wedstrijddatum": "2026-12-05T11:45:00+0100",
+  "datumopgemaakt": "5 dec.",
+  "wedstrijd": "ST SO Soest/VVZ'49 O14-1 - Roda '46 O14-2",
+  "uitslag": "5 - 3",
+  "thuisteam": "ST SO Soest/VVZ'49 O14-1",
+  "uitteam": "Roda '46 O14-2",
+  "accommodatie": "Sportpark Bosstraat-Oost",
+  "status": "Uitgespeeld",
+  "competitiesoort": "regulier",
+  "thuisteamLogo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png",
+  "uitteamLogo": "data/logos/E1E12846B3BD1D757A7C44046C155F67.png"
+ },
+ {
   "wedstrijdcode": 21136378,
   "wedstrijddatum": "2026-11-28T13:30:00+0100",
   "datumopgemaakt": "28 nov.",
