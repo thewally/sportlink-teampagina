@@ -1,5 +1,19 @@
 [
  {
+  "wedstrijdcode": 21135583,
+  "wedstrijddatum": "2026-12-12T11:15:00+0100",
+  "datumopgemaakt": "12 dec.",
+  "wedstrijd": "ST SO Soest/VVZ'49 O14-6 - IJsselmeervogels O14-3",
+  "uitslag": "9 - 2",
+  "thuisteam": "ST SO Soest/VVZ'49 O14-6",
+  "uitteam": "IJsselmeervogels O14-3",
+  "accommodatie": "Sportpark Zonnegloren",
+  "status": "Uitgespeeld",
+  "competitiesoort": "regulier",
+  "thuisteamLogo": "data/logos/185BE097AE2F6645AF8AAA77D9C88EBF.png",
+  "uitteamLogo": "data/logos/C6875A6D391E4AE28983CE221085F3E6.png"
+ },
+ {
   "wedstrijdcode": 21135569,
   "wedstrijddatum": "2026-12-02T18:45:00+0100",
   "datumopgemaakt": "2 dec.",
